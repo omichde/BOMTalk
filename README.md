@@ -20,7 +20,7 @@ at tag [`v1.0`](https://github.com/omichde/BOMTalk/tree/v1.0).
 
 ## Requirements
 
-- iOS 17 / macOS 14
+- iOS 17 / macOS 14 / tvOS 17
 - Swift 6.2 (Xcode 26 or later)
 
 ## Installation
